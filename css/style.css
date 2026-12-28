@@ -62,3 +62,14 @@ thead{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidde
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 @media print{.thanh,footer,.nuts,.troi,.le{display:none}figure,tr,li,.o{break-inside:avoid}.hero{min-height:0}*{print-color-adjust:exact;-webkit-print-color-adjust:exact}}
+/*tk*/
+.tk .bon{grid-template-columns:minmax(0,1fr)}
+.tk .o{display:grid;grid-template-columns:minmax(0,270px) minmax(0,1fr);gap:18px 48px;align-items:start}
+.tk .o:nth-child(n){background:#fff}.tk .o:nth-child(even){background:#FFE0EE}
+.tk .o h3{margin:0;text-wrap:balance}
+.tk .noi>*+*{margin-top:14px}.tk .noi p{margin-bottom:0;max-width:72ch}
+.tk .hai{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px 36px;margin-top:22px}
+.tk h4{margin:0 0 8px;font-size:1.08em;color:#B02468}
+.tk ul{list-style:disc;margin:0;padding-left:1.15em}.tk li+li{margin-top:8px}.tk li::marker{color:#F0559A}
+@media(max-width:900px){.tk .o{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.tk .hai{grid-template-columns:minmax(0,1fr)}}
